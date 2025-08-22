@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Панель управления</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: #111;
+      color: #eee;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    h1 {
+      font-size: 2em;
+      margin-bottom: 0.5em;
+    }
+    .status {
+      background: #222;
+      padding: 1em 2em;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #000;
+    }
+    .status p {
+      margin: 0.5em 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Панель управления</h1>
+  <div class="status">
+    <p>🟢 Статус: Активна</p>
+    <p>🔐 Доступ: Только для администратора</p>
+    <p>📦 Версия: 1.0.0</p>
+  </div>
+</body>
+</html>
